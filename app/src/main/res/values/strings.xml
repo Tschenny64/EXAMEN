@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">EXAMEN</string>
+    <string name="pantalla_series">Series</string>
+    <string name="cargando">Cargando</string>
+    <string name="error">Error\n</string>
+    <string name="atras">Atras</string>
+    <string name="pantalla_usuario">Usuario</string>
+    <string name="aceptar">Aceptar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="pantalla_temporadas">Temporadas</string>
+    <string name="reproducir">Reproducir</string>
+    <string name="pantalla_puntuaciones">Puntuaciones</string>
+    <string name="guardar">Guardar</string>
+</resources>
